@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard | AI Recipe Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+if(!localStorage.getItem("uid")){
+    window.location = "login.html";
+}
+</script>
+
+<div class="header">
+    AI RECIPE GENERATOR
+    <span id="username" style="float:right;"></span>
+</div>
+
+
+<div class="container menu">
+    <h2>Dashboard</h2>
+
+    <button onclick="goPage('ingredients.html')">➕ Add Ingredients</button>
+    <button onclick="goPage('saved.html')">📋 Saved Recipes</button>
+    <button onclick="goPage('favourites.html')">❤️ Favourite Recipes</button>
+    <button onclick="logout()" class="danger">🚪 Logout</button>
+</div>
+
+<script src="script.js"></script>
+<script>
+    showUser();
+</script>
+
+</body>
+</html>

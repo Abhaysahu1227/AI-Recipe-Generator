@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Ingredients</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN CHECK -->
+<script>
+    if(!localStorage.getItem("uid")){
+        window.location = "login.html";
+    }
+</script>
+
+<!-- HEADER -->
+<div class="header">
+    AI RECIPE GENERATOR
+    <span id="username" style="float:right;"></span>
+</div>
+
+<div class="container">
+    <h2>Add Ingredients</h2>
+
+    <p><b>Common Ingredients (tap to add):</b></p>
+
+    <!-- INGREDIENT CHIPS -->
+    <div class="ing-list">
+        <span onclick="addIng('Potato')">Potato</span>
+        <span onclick="addIng('Onion')">Onion</span>
+        <span onclick="addIng('Tomato')">Tomato</span>
+        <span onclick="addIng('Garlic')">Garlic</span>
+        <span onclick="addIng('Ginger')">Ginger</span>
+        <span onclick="addIng('Chilli')">Chilli</span>
+        <span onclick="addIng('Capsicum')">Capsicum</span>
+        <span onclick="addIng('Carrot')">Carrot</span>
+        <span onclick="addIng('Peas')">Peas</span>
+        <span onclick="addIng('Paneer')">Paneer</span>
+    </div>
+
+    <!-- INGREDIENT INPUT -->
+    <textarea id="ing"
+              placeholder="Ingredients will appear here..."
+              autofocus></textarea>
+
+    <button onclick="generateRecipe()">Generate Recipe</button>
+
+    <!-- OUTPUT -->
+    <div id="out"></div>
+
+    <button onclick="goPage('index.html')">⬅ Back</button>
+</div>
+
+<!-- LOAD SCRIPT FIRST -->
+<script src="script.js"></script>
+
+<!-- CALL FUNCTIONS AFTER SCRIPT LOAD -->
+<script>
+    showUser();                       // username on header
+    enableEnter("ing", generateRecipe); // Enter key support
+</script>
+
+</body>
+</html>

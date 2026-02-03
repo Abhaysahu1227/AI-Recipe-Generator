@@ -1,0 +1,89 @@
+body{
+ font-family: Arial;
+ background: linear-gradient(to right,#ffecd2,#fcb69f);
+ margin:0;
+}
+
+.header{
+ background:#ff5722;
+ color:white;
+ text-align:center;
+ padding:15px;
+ font-size:26px;
+ font-weight:bold;
+}
+
+.container{
+ background:white;
+ width:420px;
+ margin:40px auto;
+ padding:25px;
+ border-radius:10px;
+ box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+input, textarea{
+ width:100%;
+ padding:10px;
+ margin:8px 0;
+ border-radius:6px;
+ border:1px solid #ccc;
+}
+
+button{
+ width:100%;
+ padding:10px;
+ background:#ff5722;
+ color:white;
+ border:none;
+ border-radius:6px;
+ font-size:16px;
+ margin-top:10px;
+ cursor:pointer;
+}
+
+button:hover{
+ background:#e64a19;
+}
+
+.menu button{
+ margin:10px 0;
+}
+
+.card{
+ background:#fff3e0;
+ padding:12px;
+ margin-top:10px;
+ border-radius:8px;
+}
+
+.link{
+ text-align:center;
+ margin-top:15px;
+}
+
+.danger{
+ background:crimson;
+}
+/* ---------- INGREDIENT CHIP STYLE ---------- */
+.ing-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.ing-list span {
+    padding: 5px 10px;
+    background: #f1f1f1;
+    border-radius: 15px;
+    font-size: 13px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+}
+
+.ing-list span:hover {
+    background: #ff5722;
+    color: white;
+    border-color: #ff5722;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">AI RECIPE GENERATOR</div>
+
+<div class="container">
+    <h2>Login</h2>
+
+    <input id="l_email" placeholder="Email" autofocus>
+    <input id="l_pass" type="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <p>
+        New user?
+        <a href="signup.html">Signup</a>
+    </p>
+</div>
+
+<script src="script.js"></script>
+<script>
+    enableEnter("l_pass", login);
+</script>
+
+</body>
+</html>

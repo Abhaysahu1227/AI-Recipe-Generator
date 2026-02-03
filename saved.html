@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saved Recipes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    AI RECIPE GENERATOR
+    <span id="username" style="float:right;"></span>
+</div>
+
+
+<div class="container">
+    <h2>Saved Recipes</h2>
+    <div id="savedList"></div>
+
+    <button onclick="goPage('index.html')">⬅ Back</button>
+</div>
+
+<script src="script.js"></script>
+<script>loadSaved();</script>
+<script>
+    showUser();
+</script>
+
+</body>
+</html>
